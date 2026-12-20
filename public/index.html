@@ -1,0 +1,192 @@
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com" rel="stylesheet">
+<body>
+<img src='logo.png' style="float:left; height:80px">
+<center>
+
+<h1 class="hero-heading">Your Local Handy Mover</h1>
+<br/>
+<h2>Local moves anywhere in North East England</h2>
+
+<br/>
+<div class="glass-wrapper">
+  <form class="glass-form">
+    <h3>Free Moving Quote</h3>
+    <p class="subtitle">Sign in to continue to your account.</p>
+
+    <div class="form-group">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="alex@example.com" required />
+    </div>
+
+    <div class="form-group">
+      <label for="password">Name</label>
+      <input type="text" id="password" placeholder="sdf" required />
+    </div>
+
+    <button type="submit" class="glass-btn">Get a Quote</button>
+  </form>
+</div>
+
+
+
+</center>
+<style>
+@import url('https://googleapis.com');
+
+
+.hero-heading {
+padding-top:30px;
+    font-family: 'Newsreader', Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: #ffffff;
+  font-style: italic;
+  text-align: center;
+  max-width: 18ch; /* Keeps the line break balanced on smaller screens */
+  margin: 0 auto;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+ 
+h2{
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 400;
+ font-size: clamp(0.875rem, 1.2vw, 1rem); /* 14px to 16px */
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+  max-width: 56ch; /* Forces the clean 2-line wrap seen in the image */
+  margin: 1rem auto 0;
+}
+.topnav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a:hover {
+  color: cccccc;
+}
+
+
+/* Example vibrant backdrop so the glass effect stands out */
+.glass-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position:relative;
+  top:-150px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.glass-form {
+  width: 100%;
+  max-width: 400px;
+  padding: 2.25rem;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.glass-form h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.glass-form .subtitle {
+  margin: 0 0 1.75rem;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.form-group input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+.form-group input::placeholder {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.form-group input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.12);
+}
+
+.glass-btn {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.85rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e1b4b;
+  background: #ffffff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.glass-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+@media only screen and (max-width: 600px) {
+.glass-wrapper {
+  position:relative;
+  top:-150px !important;
+}
+body {
+	background-image: url('bg1.png'); 
+background-size:contain ; 
+background-repeat: no-repeat;  background-position: top; 
+background-color: #140D06;
+}
+}
+@media only screen and (min-width:600px) {
+ body{
+background-image: url('bg1.png'); 
+background-size: cover;; background-repeat: no-repeat;  background-position: center bottom; 
+}
+}
+</style>
+<center><span style="font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; position:relative;  top:-330px !important; font-size:10px;color:white">&copy; 2026 All rights reserved.</span>
+</center>
+222
+</body>
